@@ -1,0 +1,4 @@
+My First Open Source Contribution
+
+I am learning Git and GitHub.
+My goal is to contribute to open-source projects through GSoC 2027.
